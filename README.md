@@ -24,14 +24,13 @@ pnpm create next-app --example https://github.com/vercel-labs/ai-sdk-preview-pyt
 
 To run the example locally you need to:
 
-1. Sign up for accounts with the AI providers you want to use (e.g., OpenAI, Anthropic).
-2. Obtain API keys for each provider.
-3. Set the required environment variables as shown in the `.env.example` file, but in a new file called `.env`.
-4. `pnpm install` to install the required Node dependencies.
-5. `virtualenv venv` to create a virtual environment.
-6. `source venv/bin/activate` to activate the virtual environment.
-7. `pip install -r requirements.txt` to install the required Python dependencies.
-8. `pnpm dev` to launch the development server.
+1. Install the [Vercel CLI](https://vercel.com/docs/cli) and run `vercel link` from the project root.
+2. Run `vercel env pull .env.local` to pull the project's [OIDC token](https://vercel.com/docs/oidc) for AI Gateway. Run the same command again when the local token expires.
+3. Run `pnpm install` to install the Node dependencies.
+4. Run `virtualenv venv` to create a virtual environment.
+5. Run `source venv/bin/activate` to activate the virtual environment.
+6. Run `pip install -r requirements.txt` to install the Python dependencies.
+7. Run `pnpm dev` to launch the development server.
 
 ## Learn More
 
